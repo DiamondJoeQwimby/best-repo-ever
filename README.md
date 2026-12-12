@@ -1,5 +1,7 @@
 # best-repo-ever
 
 Adding text to a file.
-Text for new-branch-1
+
+Change for new-branch-2
+
 Posting to see changes.
